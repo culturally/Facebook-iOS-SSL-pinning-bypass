@@ -5,7 +5,7 @@ Get your private api endpoints now!!
 
 ## Info
 
-- Current version which was bypassed: 514.0.0 (Unreleased currently private)
+- Current version which was bypassed: 514.0.0 (Unreleased, currently privated)
 - You can now intercept all requests
 - iOS Only
 - Tested on iOS 15.4.1
